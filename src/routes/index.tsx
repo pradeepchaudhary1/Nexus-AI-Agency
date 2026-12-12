@@ -5,6 +5,7 @@ export const Route = createFileRoute('/')({
   component: HomePage,
   head: () => ({
     meta: [
+      { name: 'business-profile-verification', content: 'HbqyRoHz4gSFcLD6qWijAjTaCfrwUnfCXoHy9p-ZO1g' },
       {
         title: 'Nexus AI Agency | Autonomous AI Receptionists & 2026 AEO Optimization',
       },

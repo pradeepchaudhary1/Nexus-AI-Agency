@@ -1,0 +1,15 @@
+{
+  "name": "Nexus AI Agency",
+  "short_name": "Nexus AI",
+  "description": "Autonomous AI Voice Receptionists, WhatsApp CRM Automation & Live SEO/AEO Website Audit Platform.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
